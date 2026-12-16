@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="db4c16f3834953141babc1d6feaad385" extends="task" label="Asset Request" max_length="40" name="x_demo_custom_app_asset_request" type="collection">
+        <element attributes="import_attribute_name=estimated_cost" label="Estimated cost" max_length="15" name="estimated_cost" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=asset_category" label="Asset category" max_length="40" name="asset_category" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=justification" label="Justification" max_length="40" name="justification" type="string"/>
+    </element>
+</database>
